@@ -1,4 +1,3 @@
-
 ## Overview
 
 Seedify is a revolutionary blockchain-based platform that verifies and certifies the authenticity, quality, and provenance of agricultural seeds. The system creates an immutable record of seed production, testing, certification, and distribution, ensuring farmers and consumers have complete transparency about the seeds they purchase and plant.
